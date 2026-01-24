@@ -1,2 +1,2 @@
 Welcome to the Warhammer-gadget wiki!
-So far there aren't many features so I'll update this once there is and they aren't as easy to work out
+So far the only feature thats difficult is datasheet creation so thats the only page I'll have on here for the time being. 
