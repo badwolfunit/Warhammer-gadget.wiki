@@ -111,5 +111,5 @@ The creation of data sheet is so far the only confusing thing in this software. 
 
 ```
 
-Copy the necessary info from your codex or data cards into the corresponding field.
+Copy the necessary info from your codex or data cards into the corresponding field and place in the datasheet folder.
 This template is also in the repo under `datasheet_template`.   
