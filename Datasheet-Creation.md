@@ -9,7 +9,8 @@ The creation of data sheet is so far the only confusing thing in this software. 
         "wounds": 0,
         "leadership": 0,
         "save": 0,
-        "objective_control": 0
+        "objective_control": 0,
+        "invulnerable_save": "none"
     },
     "weapons": {
         "ranged": {
@@ -123,5 +124,22 @@ The creation of data sheet is so far the only confusing thing in this software. 
 
 ```
 
+***
+
 Copy the necessary info from your codex or data cards into the corresponding field and place in the datasheet folder.
 This template is also in the repo under `datasheet_template`.   
+
+
+***
+
+## Explanation of values
+
+### **`"unit_name"`**
+This is the name of the unit according to the datasheet
+> i.e. `"unit_name": "some_unit"`
+
+### **`"stats"`**
+This contains the following keys and values: `"movement"`, `"toughness"`, `"wounds"`, `"leadership"`, `"save"`, `"objective_control"`, `"invulnerable_save"`.
+These are all integer values except for `"invulnerable_save"` which can be both a integer or a string saying `"none"` if the unit doesn't possess a invulnerable save. `movement` is provided without the inches symbol (") and `save`, `"invulnerable` and `leadership` are provided without being appended with a plus (+).
+> i.e. `"stats": {"movement": 10, toughness": 2, "wounds": 4, "leadership": 10, "save": 6, "objective_control": 1, "invulnerable_save": "none"}`.
+> Or if they have a invulnerable save `"stats": {"movement": 10, toughness": 2, "wounds": 4, "leadership": 10, "save": 6, "objective_control": 1, "invulnerable_save": 5}`.
