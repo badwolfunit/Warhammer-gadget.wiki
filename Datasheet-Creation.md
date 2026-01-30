@@ -1,7 +1,7 @@
-The creation of data sheet is so far the only confusing thing in this software. Datasheets are stored in a .json format in the `/home/luca/.config/warhammer-gadget/datasheets/` directory. Datasheets should adhere to the the following format with the different sections duplicated and deleted as necessary.
+The creation of data sheet is so far the only confusing thing in this software. Datasheets are stored in a .json format in the `/home/luca/.config/warhammer-gadget/datasheets/` directory. Datasheets should adhere to the following format with the different sections duplicated and deleted as necessary.
 
 ```
- {
+{
     "unit_name": "name",
     "stats": {
         "movement": 0,
@@ -78,19 +78,19 @@ The creation of data sheet is so far the only confusing thing in this software. 
                 "description": "description"
             },
             "datasheet_ability_2": {
-            "name": "name",
-            "description": "description"
+                "name": "name",
+                "description": "description"
             }
-        }
-    },
-    "wargear": {
-        "wargear_1":{
-            "name": "name",
-            "description": "description"
         },
-        "wargear_2":{
-            "name": "name",
-            "description": "description"
+        "wargear": {
+            "wargear_1":{
+                "name": "name",
+                "description": "description"
+            },
+            "wargear_2":{
+                "name": "name",
+                "description": "description"
+            }
         }
     },
     "wargear_options": [
@@ -118,7 +118,7 @@ The creation of data sheet is so far the only confusing thing in this software. 
         ],
         "faction_keywords": "faction keywords"
     },
-        "lore": "lore text"
+    "lore": "lore text"
 }
 
 ```
