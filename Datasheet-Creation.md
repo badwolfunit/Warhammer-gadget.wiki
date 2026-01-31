@@ -131,6 +131,11 @@ This template is also in the repo under `datasheet_template`.
 
 
 ***
+# File naming
+This is not necessary however for ease of use it is ideal to name the datasheet files something along these lines:
+* A. `faction_name_unit_name`
+* B. `unit_name`
+As this is python snake_case is preferred however feel free to use camelCase, kerbab-case, dot.notation or anyother form of writing that doesnt use whitespace. (use-Camel-Kerbab-Case-If-You-Want-It-To-It-Sounds-Like-Something-That-You-Would-Never-Want-To-Eat)
 
 # Explanation of values
 > Note that all of the values are displayed here are purely random and any resemblance they have to any of the actually rules is purely coincidental 
@@ -145,16 +150,16 @@ These are all integer values except for `"invulnerable_save"` which can be both 
 > Or if they have a invulnerable save `"stats": {"movement": 10, toughness": 2, "wounds": 4, "leadership": 10, "save": 6, "objective_control": 1, "invulnerable_save": 5}`.
 
 ## **`"weapons"`**
-This is block is split further into `"ranged"` and `"melee"`. With in each of these are multiple arrays the first of which being `"ranged_1"` and `"melee_1"` respectively. These blocks are named in the following format with N being the Nth weapon on the datasheet `"ranged_N"` and `"melee_N"` respectively.
+This is block is split further into `"ranged"` and `"melee"`. With in each of these are multiple arrays the first of which being `"ranged_1"` and `"melee_1"` respectively. These blocks are named in the following format with N being the Nth weapon on the datasheet `"ranged_N"` and `"melee_N"` respectively. Copy the code blocks to add as many weapons as you need. Please note that the order of the weapons does not matter and even with one weapon of that type you must use the "ranged_N"/"melee_N" naming system.
 
 ### `"ranged"`
 This block is, like said above, split into `"ranged_N"` arrays within these arrays are the following keys and values:
 ```
 "ranged": {
             "ranged_1": {
-                "name": "name",
-                "range": 0,
-                "attacks": 0,
+                "name": "some_weapon",
+                "range": 72,
+                "attacks": 3,
                 "ballistic_skill": 0,
                 "strength": 0,
                 "type": ["Ranged", "type"],
@@ -162,7 +167,7 @@ This block is, like said above, split into `"ranged_N"` arrays within these arra
                 "damage": 0
             }
 ```
-Please note that ballistic skill and AP(armour piercing) are provided without `+` and `-` respectively. If the weapon has a ability that means that it automatically hits (e.g. torrent) then you would add the name of the ability to the `"type"` object and change `"ballistic_skill"` to `null`. If the weapon does not have any abilities then `type` should be as following `"type": ["Ranged"]`.
+Please note that ballistic skill and AP(armour piercing) are provided without `+` and `-` respectively and range is provided without the inches symbol ("). If the weapon has a ability that means that it automatically hits (e.g. torrent) then you would add the name of the ability to the `"type"` object and change `"ballistic_skill"` to `null`. If the weapon does not have any abilities then `type` should be as following `"type": ["Ranged"]`.
 
 ### `"melee"`
 This block, like the ranged block, is split into `"melee_N"` arrays. The format is very similar to the `"ranged"` block:
@@ -179,3 +184,79 @@ This block, like the ranged block, is split into `"melee_N"` arrays. The format 
             }
 ```
 The same rules about the `"ranged"` block applies to this block as well, except change `"ballistic_skill"` to `"weapon_skill"`.
+
+## **`"abilities"`**
+
+This is split into 4 smaller code blocks: `"core"`, `"faction"`, `"datasheet"` and `"wargear"`. The final two are yet again split into `"datasheet_N"` and `"wargear_N"` with N being the number of the ability beginning with 1. Please note that the order of the abilities does not matter and even with one ability you must use the `"datasheet_N"`/`"wargear_N"` naming system. This code block follows the format bellow:
+```
+"abilities": {
+        "core": {
+            "name": "name"
+        },
+        "faction": {
+            "name": "name"
+        },
+        "datasheet": {
+            "datasheet_ability_1": {
+                "name": "name",
+                "description": "description"
+            },
+            "datasheet_ability_2": {
+                "name": "name",
+                "description": "description"
+            }
+        },
+        "wargear": {
+            "wargear_1":{
+                "name": "name",
+                "description": "description"
+            },
+            "wargear_2":{
+                "name": "name",
+                "description": "description"
+            }
+        }
+    }
+```
+## **`"wargear_options"`**
+This is stored as an object. Each wargear option is a new string within the object. Example:
+```
+"wargear_options": [
+        "This model can have this weapon replaced with this weapon",
+        "1 model per 5 models in this unit can have this weapon replaced with this weapon",
+        "1 model in this unit can have this special wargear equipped"
+    ]
+```
+## **`"unit_composition"`**
+The block of code for unit composition is done similarly to `"wargear_options"`. Example:
+"unit_composition": [
+        "1 unit leader",
+        "4-19 other models",
+        "Each model is equipped with: some ranged weapon, some melee weapon",
+        "1 unit leader + 4-9 other models = 143 points",
+        "1 unit leader + 10-19 other models = 286",
+        "Base Size: 32mm"
+    ]
+## **`"keywords"`**
+This is for the keywords listed at the bottom of a datasheet. It is split into two section `"keywords"` and `"faction_keywords"`. These are both shown at the bottom of the datasheet which you are copying the rules out off. Example:
+```
+"keywords": {
+        "keywords":[
+        "keywords",
+        "keywords",
+        "keywords",
+        "keywords",
+        "keywords",
+        "keywords"
+        ],
+        "faction_keywords": "faction keyword"
+    }
+```
+
+## **`"lore"`**
+This is the chunk of backstory shown at the top of your codex datasheets. It is stored as a simple key and value pair with the value as a string. Example:
+```
+"lore": "lore text"
+```
+
+# **IF YOU HAVE ANY OTHER QUESTIONS ASK ME VIA ISSUES OR EMAIL ME AT [Badwolfunit@icloud.com](mailto:Badwolfunit@icloud.com)**
