@@ -261,3 +261,4 @@ This is the chunk of backstory shown at the top of your codex datasheets. It is 
 ```
 
 # **IF YOU HAVE ANY OTHER QUESTIONS ASK ME VIA ISSUES OR EMAIL ME AT [Badwolfunit@icloud.com](mailto:Badwolfunit@icloud.com)**
+## *Also if you need help making a datasheet you can email me*
