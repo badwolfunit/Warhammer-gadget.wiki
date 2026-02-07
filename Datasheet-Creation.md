@@ -1,5 +1,6 @@
 <a name="(TOP)"></a>
 The creation of data sheet is so far the only confusing thing in this software. Datasheets are stored in a .json format in the `/home/luca/.config/warhammer-gadget/datasheets/` directory. Datasheets should adhere to the following format with the different sections duplicated and deleted as necessary.
+Please note that the layout of the template is inspired by the layout provided on the Warhammer 40,000 app.
 
 ```
 {
@@ -230,6 +231,7 @@ This is stored as an object. Each wargear option is a new string within the obje
 ```
 ## **`"unit_composition"`**
 The block of code for unit composition is done similarly to `"wargear_options"`. Example:
+```
 "unit_composition": [
         "1 unit leader",
         "4-19 other models",
@@ -238,6 +240,9 @@ The block of code for unit composition is done similarly to `"wargear_options"`.
         "1 unit leader + 10-19 other models = 286",
         "Base Size: 32mm"
     ]
+```
+Notes: 
+Base size is optional.
 ## **`"keywords"`**
 This is for the keywords listed at the bottom of a datasheet. It is split into two section `"keywords"` and `"faction_keywords"`. These are both shown at the bottom of the datasheet which you are copying the rules out off. Example:
 ```
