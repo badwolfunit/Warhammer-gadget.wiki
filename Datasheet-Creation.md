@@ -143,16 +143,25 @@ As this is python snake_case is preferred however feel free to use camelCase, ke
 > Note that all of the values are displayed here are purely random and any resemblance they have to any of the actually rules is purely coincidental 
 ### **`"unit_name"`**
 This is the name of the unit according to the datasheet
-> i.e. `"unit_name": "some_unit"`
+i.e. `"unit_name": "some_unit"`
 
 ## **`"stats"`**
 This contains the following keys and values: `"movement"`, `"toughness"`, `"wounds"`, `"leadership"`, `"save"`, `"objective_control"`, `"invulnerable_save"`.
-These are all integer values except for `"invulnerable_save"` which can be both a integer or a string saying `"none"` if the unit doesn't possess a invulnerable save. `movement` is provided without the inches symbol (") and `save` and `leadership` are provided without being appended with a plus (+).
-> i.e. `"stats": {"movement": 10, toughness": 2, "wounds": 4, "leadership": 10, "save": 6, "objective_control": 1, "invulnerable_save": "none"}`.
+These are all integer values except for `"invulnerable_save"` which can be both a integer or a string saying `"none"` if the unit doesn't possess a invulnerable save. `movement` is provided without the inches symbol (") and `save` and `leadership` are provided without being appended with a plus (+). Example:
+```"stats": {
+    "movement": 10,
+    "toughness": 2,
+    "wounds": 4,
+    "leadership": 10,
+    "save": 6,
+    "objective_control": 1,
+    "invulnerable_save": "none"
+}
+```.
 > Or if they have a invulnerable save `"stats": {"movement": 10, toughness": 2, "wounds": 4, "leadership": 10, "save": 6, "objective_control": 1, "invulnerable_save": 5}`.
 
 ## **`"weapons"`**
-This is block is split further into `"ranged"` and `"melee"`. With in each of these are multiple arrays the first of which being `"ranged_1"` and `"melee_1"` respectively. These blocks are named in the following format with N being the Nth weapon on the datasheet `"ranged_N"` and `"melee_N"` respectively. Copy the code blocks to add as many weapons as you need. Please note that the order of the weapons does not matter and even with one weapon of that type you must use the "ranged_N"/"melee_N" naming system.
+This block is split further into `"ranged"` and `"melee"`. With in each of these are multiple arrays the first of which being `"ranged_1"` and `"melee_1"` respectively. These blocks are named in the following format with N being the Nth weapon on the datasheet `"ranged_N"` and `"melee_N"` respectively. Copy the code blocks to add as many weapons as you need. Please note that the order of the weapons does not matter and even with one weapon of that type you must use the "ranged_N"/"melee_N" naming system.
 
 ### `"ranged"`
 This block is, like said above, split into `"ranged_N"` arrays within these arrays are the following keys and values:
