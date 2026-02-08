@@ -175,6 +175,8 @@ Or if they have a invulnerable save:
 
 ## **`"weapons"`**
 This block is split further into `"ranged"` and `"melee"`. With in each of these are multiple arrays the first of which being `"ranged_1"` and `"melee_1"` respectively. These blocks are named in the following format with N being the Nth weapon on the datasheet `"ranged_N"` and `"melee_N"` respectively. Copy the code blocks to add as many weapons as you need. Please note that the order of the weapons does not matter and even with one weapon of that type you must use the "ranged_N"/"melee_N" naming system.
+Note:
+Even if the unit (for some reason) has no ranged or melee weapons remove `"ranged"` and `"melee"` however leave `"weapons"`. If not a error will be caused and it will not be able to show any more of the datasheet.
 
 ### `"ranged"`
 This block is, like said above, split into `"ranged_N"` arrays within these arrays are the following keys and values:
@@ -192,6 +194,8 @@ This block is, like said above, split into `"ranged_N"` arrays within these arra
             }
 ```
 Please note that ballistic skill and AP(armour piercing) are provided without `+` and `-` respectively and range is provided without the inches symbol ("). If the weapon has a ability that means that it automatically hits (e.g. torrent) then you would add the name of the ability to the `"type"` object and change `"ballistic_skill"` to `null`. If the weapon does not have any abilities then `type` should be as following `"type": ["Ranged"]`.
+Note:
+If the unit does not have any ranged weapons delete the ranged section.
 
 ### `"melee"`
 This block, like the ranged block, is split into `"melee_N"` arrays. The format is very similar to the `"ranged"` block:
@@ -208,6 +212,8 @@ This block, like the ranged block, is split into `"melee_N"` arrays. The format 
             }
 ```
 The same rules about the `"ranged"` block applies to this block as well, except change `"ballistic_skill"` to `"weapon_skill"`.
+Note:
+If the unit does not have any melee weapons delete this block.
 
 ## **`"abilities"`**
 
@@ -253,6 +259,8 @@ This is stored as an object. Each wargear option is a new string within the obje
         "1 model in this unit can have this special wargear equipped"
     ]
 ```
+Note:
+This block can be deleted if not applicable to the unit's datasheet
 ## **`"unit_composition"`**
 The block of code for unit composition is done similarly to `"wargear_options"`. Example:
 ```
@@ -283,11 +291,13 @@ This is for the keywords listed at the bottom of a datasheet. It is split into t
     }
 ```
 
-**`"lore"`**
+## **`"lore"`**
 This is the chunk of backstory shown at the top of your codex datasheets. It is stored as a simple key and value pair with the value as a string. Example:
 ```
-## "lore": "lore text"
+"lore": "lore text"
 ```
+Note:
+This is optional as it does not affect gameplay.
 
 # **IF YOU HAVE ANY OTHER QUESTIONS ASK ME VIA ISSUES OR EMAIL ME AT [Badwolfunit@icloud.com](mailto:Badwolfunit@icloud.com)**
 ## *Also if you need help making a datasheet you can email me*
