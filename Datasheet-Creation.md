@@ -2,6 +2,8 @@
 The creation of data sheet is so far the only confusing thing in this software. Datasheets are stored in a .json format in the `/home/luca/.config/warhammer-gadget/datasheets/` directory. Datasheets should adhere to the following format with the different sections duplicated and deleted as necessary.
 Please note that the layout of the template is inspired by the layout provided on the Warhammer 40,000 app.
 
+# Example
+
 ```
 {
     "unit_name": "name",
