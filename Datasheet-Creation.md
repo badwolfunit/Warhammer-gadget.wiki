@@ -159,8 +159,19 @@ These are all integer values except for `"invulnerable_save"` which can be both 
     "objective_control": 1,
     "invulnerable_save": "none"
 }
-```.
-> Or if they have a invulnerable save `"stats": {"movement": 10, toughness": 2, "wounds": 4, "leadership": 10, "save": 6, "objective_control": 1, "invulnerable_save": 5}`.
+```
+Or if they have a invulnerable save:
+```
+"stats": {
+    "movement": 10,
+    "toughness": 2,
+    "wounds": 4,
+    "leadership": 10,
+    "save": 6,
+    "objective_control": 1,
+    "invulnerable_save": 5
+}
+```
 
 ## **`"weapons"`**
 This block is split further into `"ranged"` and `"melee"`. With in each of these are multiple arrays the first of which being `"ranged_1"` and `"melee_1"` respectively. These blocks are named in the following format with N being the Nth weapon on the datasheet `"ranged_N"` and `"melee_N"` respectively. Copy the code blocks to add as many weapons as you need. Please note that the order of the weapons does not matter and even with one weapon of that type you must use the "ranged_N"/"melee_N" naming system.
