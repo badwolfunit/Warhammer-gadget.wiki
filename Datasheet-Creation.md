@@ -249,7 +249,7 @@ This is split into 4 smaller code blocks: `"core"`, `"faction"`, `"datasheet"` a
     }
 ```
 Note:
-If the unit does not have a core ability simply delete the block
+If the unit does not have a core or wargear ability simply delete the corresponding block
 ## **`"wargear_options"`**
 This is stored as an object. Each wargear option is a new string within the object. Example:
 ```
