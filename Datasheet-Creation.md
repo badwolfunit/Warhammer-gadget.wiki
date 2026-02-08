@@ -149,7 +149,7 @@ i.e. `"unit_name": "some_unit"`
 
 ## **`"stats"`**
 This contains the following keys and values: `"movement"`, `"toughness"`, `"wounds"`, `"leadership"`, `"save"`, `"objective_control"`, `"invulnerable_save"`.
-These are all integer values except for `"invulnerable_save"` which can be both a integer or a `null` value if the unit doesn't possess a invulnerable save. `movement` is provided without the inches symbol (") and `save` and `leadership` are provided without being appended with a plus (+). Example:
+These are all integer values except for `"invulnerable_save"` which can be both a integer or a `null` value if the unit doesn't possess a invulnerable save. `movement` is provided without the inches symbol (") and `save`, `invulnerable_save` and `leadership` are provided without being appended with a plus (+). Example:
 ```"stats": {
     "movement": 10,
     "toughness": 2,
