@@ -275,7 +275,7 @@ This is for the keywords listed at the bottom of a datasheet. It is split into t
 **`"lore"`**
 This is the chunk of backstory shown at the top of your codex datasheets. It is stored as a simple key and value pair with the value as a string. Example:
 ```
-"lore": "lore text"
+## "lore": "lore text"
 ```
 
 # **IF YOU HAVE ANY OTHER QUESTIONS ASK ME VIA ISSUES OR EMAIL ME AT [Badwolfunit@icloud.com](mailto:Badwolfunit@icloud.com)**
