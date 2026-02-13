@@ -275,6 +275,39 @@ The block of code for unit composition is done similarly to `"wargear_options"`.
 ```
 Notes: 
 Base size is optional.
+
+## **`"transport"`**
+**This block is for transport units only**
+This is a basic string containing rules on how many and which models can embark on the transport. Example:
+```
+"transport": "This model  has a transport capacity 14 infantry models"
+```
+Note:
+This block can be deleted if not applicable to the unit's datasheet
+
+## **`"damaged"`**
+This block is comprised of two sections: `"damaged_range"` and `"damaged_rule"`. `"damaged_range"` is the range said on the datasheet (e.g. 1-5 wounds remaining). `"damaged_rule"` describes the debuff applied to the unit when it is within the damaged range. Example:
+```
+"damaged": {
+        "damaged_range": "1-5 wounds remaining",
+        "damaged_rule": "When this unit has 1-5 wounds remaining, apply this debuff"
+}
+```
+Note:
+This block can be deleted if not applicable to the unit's datasheet
+
+## **`"leader"**
+This designates whether the unit is a leader. It can be set a string saying what units it can lead or if the model isn't a leader it can either be set to null or omitted entirely. Example
+If the model is a leader:
+```
+"leader": "This model can be attached to the following units: Some unit"
+```
+or if the model isn't a leader:
+```
+"leader": false
+```
+or `"leader"` is omitted entirely.
+
 ## **`"keywords"`**
 This is for the keywords listed at the bottom of a datasheet. It is split into two section `"keywords"` and `"faction_keywords"`. These are both shown at the bottom of the datasheet which you are copying the rules out off. Example:
 ```
